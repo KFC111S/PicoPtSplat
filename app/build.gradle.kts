@@ -14,11 +14,11 @@ val localProps = Properties().apply {
 val apiBaseUrl = localProps.getProperty("photosplat.baseUrl") ?: "http://118.31.126.209:8765"
 
 android {
-    namespace = "com.jiarui.photosplat"
+    namespace = "com.jiarui.shijing"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.jiarui.photosplat"
+        applicationId = "com.jiarui.shijing"
         minSdk = 35
         targetSdk = 35
         versionCode = 1
