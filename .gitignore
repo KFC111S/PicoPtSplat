@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration (SDK path etc.)
+local.properties
+
+# Logs / OS
+*.log
+.DS_Store
+
+# IDE
+.externalNativeBuild/
+.cxx/
+.idea/
+*.iml
+
+# Build artifacts
+*.apk
+*.aab
+*.jks
+*.keystore
+*.hprof
+google-services.json
+output.json
+
+# 运行时截图
+captures/
+
+# 敏感凭证（禁止提交）
+*.pem
+*.key
+*.ppk
+.ouo_key
+.ouo_key.txt
+apikey.txt
+.env
+.env.*
+secrets/
+keys/
